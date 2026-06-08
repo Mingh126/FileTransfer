@@ -1,0 +1,36 @@
+# Build directories
+build/
+release/
+debug/
+Makefile
+*.o
+*.obj
+*.moc
+*.rcc
+*.ui
+
+# Qt Creator files
+*.pro.user
+*.pro.user.*
+.qmake.stash
+.qmake.cache
+.qmake.conf
+
+# IDE files
+.qtc_clangd/
+*.autosave
+CMakeLists.txt.user
+
+# Compiled output
+*.exe
+*.dll
+*.so
+*.dylib
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
